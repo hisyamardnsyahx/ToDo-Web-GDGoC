@@ -2,7 +2,8 @@ function formatDate(date: string): string {
   return date.split("T")[0]
 }
 
-const API_BASE_URL = "https://todo-gdgoc.up.railway.app/api"
+const API_BASE_URL =
+  process.env.NEXT_PUBLIC_API_BASE_URL ?? "https://todo-gdgoc.up.railway.app/api"
 
 interface ApiResponse<T = unknown> {
   data?: T
